@@ -9,7 +9,7 @@ The heart of the program consists of an infinite loop with a state machine where
 
 **MOVE FORWARD**
 
-In thus state the robot recieves the laser data while moving forward. If the robot detects an obstacle nearby, it switches to the next state ```move backward```.  
+Here, the robot recieves the laser data while moving forward. If the robot detects an obstacle nearby, it switches to the next state ```move backward```.  
 
 **MOVE BACKWARD**
 
@@ -21,7 +21,7 @@ The turning behavior is quite simple: if the robot detects an obstacle to the le
 
 **SPIRAL**
 
-We enter this state if there are no obstacles nearby but I also included a certain probability to enter this state because if I didn't include this condition, it would spiral too frequently, which is not practical.
+We enter this state if there are no obstacles nearby but I also included a certain probability to enter this state because if it weren't for this condition, it would spiral too frequently, which is not practical.
 
 On the other hand, to perform this movement I've kept the angular velocity constant while gradually increasing the linear velocity.
 In this state, the robot also checks if it has an obstacle nearby to change to the ```turn``` state if that's the case.
