@@ -5,7 +5,7 @@ The purpose of this assignment is to program a vacuum cleaner using the laser. W
 The heart of the program consists of an infinite loop with a state machine where the robot's decision-making takes place. It consists of 4 states: move forward, move backward, turn and spiral.
 
 
-<img src="https://github.com/eochoa2020/Mobile-Robotics/blob/main/p1/states.jpg" width="600"/> <br>
+<img src="https://github.com/urjc-docencia-robotica-movil/blog-robotica-movil-24-25-eochoa2020/blob/main/p1/states.jpg" width="600"/> <br>
 
 **MOVE FORWARD**
 
@@ -29,15 +29,14 @@ In this state, the robot also checks if it has an obstacle nearby to change to t
 # Execution
 First, I tried running the code without the spiral state to see the result. It covers a decent amount of surface but this method is too slow.
 
-
-![](https://github.com/eochoa2020/Mobile-Robotics/blob/main/p1/sinSPIRAL.png)
-
-
 Using the spiral method covers more surface area in less time, making it an effective navigation algorithm.
 However, programming a vacuum cleaner without having a map is not very efficient because it doesn't clean the entire surface properly. Moreover, this method is non-deterministic, as random turns can result in widely varying cleaning times for the same area.
 With a self-localization method, a better outcome could be achieved, cleaning the entire surface in an excellent amount of time.
 
+Here's a 3 minutes video demonstration of the final code: [link](https://www.youtube.com/watch?v=TgjKDcKMIJ4)
 
-Here's a 3 minutes video demonstration of the final code: [link](https://youtu.be/-qHZvrkvipE?si=nYqTF8QncwTQujaL)
+After about 20 minutes, the robot would have cleaned most of the surface.
+
+![](https://github.com/urjc-docencia-robotica-movil/blog-robotica-movil-24-25-eochoa2020/blob/main/p1/exec.jpeg)
 
 Next I have a video where instead of switching to the spiral state after the turn, I do it on the move forward state so that when the robot is moving, it occasionally spirals if there is no obstacle nearby. However many times it would spiral over itself, meaning it would clean the same area multiple times, so I decided not to implement it this way. [Video](https://youtu.be/PiO8hAKwViQ?si=pKWNY_ZfoqMy8Akj)
